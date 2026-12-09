@@ -410,3 +410,26 @@ a:focus-visible, button:focus-visible, input:focus-visible, [tabindex]:focus-vis
   .chart-title { font-size: 1.05rem; margin-bottom: 6px; }
   .levels > div { grid-template-columns: 1fr; gap: 4px; }
 }
+
+/* ---------- privacy self-check ---------- */
+.privacy-check { border-top: 1px solid var(--rule); }
+.privacy-check .check-note { color: var(--ink-3); font-size: 0.9rem; }
+.check-question { border: 0; border-top: 1px solid var(--rule); padding: 24px 0; margin: 0; min-width: 0; }
+.check-question legend { display: contents; font-weight: 600; font-size: 1.06rem; }
+.check-question legend span { color: var(--millie); font-size: 0.8rem; margin-right: 8px; }
+.check-question p { color: var(--ink-2); font-size: 0.9rem; margin: 8px 0 14px; }
+.check-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.check-options label { cursor: pointer; display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border: 1px solid var(--rule); border-radius: 6px; background: var(--surface); font-size: 0.9rem; }
+.check-options label:has(input:checked) { border-color: var(--millie); background: var(--millie-soft); }
+.check-options input { accent-color: var(--millie); }
+.privacy-check button { cursor: pointer; border: 0; border-radius: 6px; padding: 12px 20px; background: var(--ink); color: white; font: 600 0.95rem var(--sans); }
+.privacy-check button:hover { background: var(--millie); }
+.privacy-check :focus-visible { outline: 3px solid var(--millie); outline-offset: 3px; }
+.privacy-result { margin-top: 28px; padding: 24px; border: 1px solid var(--rule); border-top: 3px solid var(--millie); border-radius: 8px; background: var(--surface); scroll-margin-top: 24px; }
+.privacy-result .result-kicker { margin: 0; color: var(--millie); font: 600 0.75rem var(--sans); text-transform: uppercase; letter-spacing: 0.08em; }
+.privacy-result h3 { margin: 8px 0; font: 500 3rem/1 var(--serif); }
+.privacy-result h3 span { font-size: 1.3rem; color: var(--ink-3); }
+.privacy-result h4 { margin-bottom: 8px; }
+.privacy-result li { margin-bottom: 8px; }
+.score-scale { position: relative; height: 12px; margin: 18px 6px 24px; border-radius: 999px; background: linear-gradient(to right, #c84949, #e7b74d 50%, #4d9870); }
+.score-marker { position: absolute; left: var(--score); top: 50%; width: 18px; height: 18px; border: 3px solid var(--surface); border-radius: 50%; background: var(--ink); box-shadow: 0 0 0 1px var(--ink); transform: translate(-50%, -50%); }

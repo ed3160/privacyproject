@@ -1,8 +1,11 @@
+import { setupQuestionnaire } from './questionnaire.js';
 import './styles.css';
 import scrollama from 'scrollama';
 import { createMap } from './map.js';
 import { createCover } from './cover.js';
 import { renderBadges, renderClaims, renderSettings, renderReferences, fillEvidence, activityCard } from './content.js';
+
+setupQuestionnaire();
 
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const load = (f) => fetch(`${import.meta.env.BASE_URL}data/${f}`).then((r) => {
